@@ -39,8 +39,9 @@ The symfony core already contains some services (defined in symfony/lib/config/c
 * sf_event_dispatcher
 * sf_filesystem (operations are automatically logged)
 
-These services can be used to define your own services. 
-Is you see any service to add, please [create an issue](https://github.com/LExpress/symfony1/issues).
+These services can be used to define your own services.
+
+If you see any service to add, please [create an issue](https://github.com/LExpress/symfony1/issues).
 
 ## Call services
 Services can be accessed from sfContext or any controller:
