@@ -19,6 +19,8 @@ all:
       class: myAuthService
       arguments:
         - %auth.host%
+      calls:
+        - [ setEventDispatcher, [ @sf_event_dispatcher ] ]
 
 dev:
   parameters:
