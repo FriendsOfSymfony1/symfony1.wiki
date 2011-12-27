@@ -1,4 +1,4 @@
-You phantasm on Symfony2 dependency injection container component, but you prefer working with symfony1 for now. Here your dreams come true. This fork integrate the discret [dependency injection component](http://components.symfony-project.org/dependency-injection/) as natural feature of the framework.
+You are convinced by the [dependency injection](http://fabien.potencier.org/article/11/what-is-dependency-injection) container of Symfony2, but you prefer stay with symfony1 for now. Here your dreams come true. This fork integrate the discret [dependency injection component](http://components.symfony-project.org/dependency-injection/) as natural feature of the framework.
 
 Define your services in `services.yml` files. As others config files, can be located in these places :
 
@@ -7,7 +7,7 @@ Define your services in `services.yml` files. As others config files, can be loc
 * plugins/*/config/services.yml
 
 ## Exemple of YAML definition file
-Services definition is environment compatible (unlike Symfony2).
+Services definition is environment aware (unlike Symfony2).
 
 ``` yaml
 # */services.yml
@@ -29,6 +29,8 @@ test:
     auth:
       class: myAuthServiceMock
 ```
+
+See the [full documentation of the YAML format](http://components.symfony-project.org/dependency-injection/trunk/book/C-YAML-Format).
 
 ## Core services
 The symfony core already contains some services (defined in symfony/lib/config/config/services.yml):
