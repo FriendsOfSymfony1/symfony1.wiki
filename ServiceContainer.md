@@ -13,16 +13,16 @@ Services definition is environment compatible (unlike Symfony2).
 # */services.yml
 all:
   parameters:
-    auth_host: http://example.com/auth.php
+    auth.host: http://example.com/auth.php
   services:
     auth:
       class: myAuthService
       arguments:
-        - %auth_host%
+        - %auth.host%
 
 dev:
   parameters:
-    auth_host: http://localhost/auth.php
+    auth.host: http://localhost/auth.php
 
 test:
   services:
