@@ -1,4 +1,5 @@
-You are convinced by the [dependency injection](http://fabien.potencier.org/article/11/what-is-dependency-injection) container of Symfony2, but you prefer stay with symfony1 for now. Here your dreams come true. This fork integrate the discret [dependency injection component](http://components.symfony-project.org/dependency-injection/) as natural feature of the framework.
+You are convinced by the [dependency injection](http://fabien.potencier.org/article/11/what-is-dependency-injection) container of Symfony2, but you prefer stay with symfony1 for now. Here your dreams come true.  
+This fork integrate the discret [dependency injection component](http://components.symfony-project.org/dependency-injection/) as natural feature of the framework.
 
 Define your services in `services.yml` files. As others config files, can be located in these places :
 
@@ -9,7 +10,7 @@ Define your services in `services.yml` files. As others config files, can be loc
 ## Exemple of YAML definition file
 Services definition is environment aware (unlike Symfony2).
 
-``` yaml
+```yaml
 # */services.yml
 all:
   parameters:
@@ -50,7 +51,9 @@ If you see any service to add, please [create an issue](https://github.com/LExpr
 Services can be accessed from sfContext or any controller:
 
 **From an action**
-``` php
+```php
+<?php
+
 class myModuleActions extends sfActions
 {
   public function executeIndex()
@@ -62,12 +65,16 @@ class myModuleActions extends sfActions
 ```
 
 **Via sfContext**
-``` php
+```php
+<?php
+
 sfContext::getInstance()->getService('sf_filesystem');
 ```
 
 **From a task**
-``` php
+```php
+<?php
+
 class myTask extends sfTask
 {
   public function run()
