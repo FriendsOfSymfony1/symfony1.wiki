@@ -1,5 +1,5 @@
 You are convinced by the [dependency injection](http://fabien.potencier.org/article/11/what-is-dependency-injection) container of Symfony2, but you prefer stay with symfony1 for now. Here your dreams come true.  
-This fork integrate the discret [dependency injection component](http://components.symfony-project.org/dependency-injection/) as natural feature of the framework.
+This fork integrate the discret [dependency injection component](http://svn.symfony-project.org/components/dependency_injection/trunk/doc/) as natural feature of the framework.
 
 Define your services in `services.yml` files. As others config files, can be located in these places :
 
