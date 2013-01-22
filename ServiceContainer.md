@@ -41,6 +41,7 @@ The symfony core already contains some services (defined in symfony/lib/config/c
 * sf_formatter
 * sf_event_dispatcher
 * sf_logger
+* sf_user
 * sf_filesystem (operations are automatically logged)
 
 These services can be used to define your own services.
