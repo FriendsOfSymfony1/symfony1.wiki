@@ -7,7 +7,7 @@ Define your services in `services.yml` files. As others config files, can be loc
 * config/services.yml
 * plugins/*/config/services.yml
 
-## Exemple of YAML definition file
+## Example of YAML definition file
 Services definition is environment aware (unlike Symfony2).
 
 ```yaml
