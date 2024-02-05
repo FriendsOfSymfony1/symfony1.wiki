@@ -25,4 +25,13 @@ class ProjectConfiguration extends sfProjectConfiguration
 
 ```
 - If you are using doctrine, you can install it using the `composer require friendsofsymfony1/doctrine1"^1.5"` command. In this case, you need to set the `sf_doctrine_dir` option in `sfConfig`, which should point to the `vendor/friendsofsymfony1/doctrine1/lib` directory.
-- You must remove the `sfCoreAutoload::register()` call from the `ProjectConfiguration.php` file.
+- You must remove the `sfCoreAutoload::register()` call from the `ProjectConfiguration.php` file and you need to replace the path to the autoloader:
+```php
+<?php
+
+require_once(__DIR__.'/../vendor/autoload.php');
+
+class ProjectConfiguration extends sfProjectConfiguration {
+...
+
+```
