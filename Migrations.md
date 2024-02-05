@@ -24,3 +24,4 @@ class ProjectConfiguration extends sfProjectConfiguration
 }
 
 ```
+- If you are using doctrine, you can install it using the `composer require friendsofsymfony1/doctrine1"^1.5"` command. In this case, you need to set the sf_doctrine_dir option in `sfConfig`, which should point to the `vendor/friendsofsymfony1/doctrine1/lib` directory.
