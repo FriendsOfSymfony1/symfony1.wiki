@@ -35,3 +35,14 @@ class ProjectConfiguration extends sfProjectConfiguration {
 ...
 
 ```
+
+## Todo
+
+- Doctrine => Doctrine_Code (is there an analyzer that can automatically replace the deprecated class?):
+```php
+/** @deprecated */
+class Doctrine extends Doctrine_Core
+{
+
+}
+```
