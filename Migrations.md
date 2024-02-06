@@ -46,3 +46,4 @@ class Doctrine extends Doctrine_Core
 
 }
 ```
+maybe: phpstan with https://github.com/phpstan/phpstan-deprecation-rules
