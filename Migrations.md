@@ -15,7 +15,7 @@ class ProjectConfiguration extends sfProjectConfiguration {
 ### Doctrine related changes to do
 
 - You can install doctrine1 using the `composer require friendsofsymfony1/doctrine1"^1.5"` command. In this case, you need to set the `sf_doctrine_dir` option in `sfConfig`, which should point to the `vendor/friendsofsymfony1/doctrine1/lib` directory.
-- You must change all `Doctrine` class occurrences to `Doctrine_Core`. The easiest way to do this is to create a `Doctrine` class (e.g.: in `ProjectConfiguration.php`) and tag it with @deprecated:
+- You must change all `Doctrine` class occurrences to `Doctrine_Core`. The easiest way to do this is to create a `Doctrine` class (eg: `ProjectConfiguration.php`) and tag it with @deprecated:
 ```php
 /** @deprecated */
 class Doctrine extends Doctrine_Core
