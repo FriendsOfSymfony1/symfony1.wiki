@@ -12,7 +12,7 @@ class ProjectConfiguration extends sfProjectConfiguration {
 
 ```
 
-- Every update steps from below.
+- Every update steps [from below](https://github.com/FriendsOfSymfony1/symfony1/wiki/Migrations#from-1518-to-1519).
 
 ### Doctrine related changes to do
 
