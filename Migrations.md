@@ -12,6 +12,8 @@ class ProjectConfiguration extends sfProjectConfiguration {
 
 ```
 
+- Every update steps from below.
+
 ### Doctrine related changes to do
 
 - You can install doctrine1 using the `composer require friendsofsymfony1/doctrine1"^1.5"` command. In this case, you need to set the `sf_doctrine_dir` option in `sfConfig`, which should point to the `vendor/friendsofsymfony1/doctrine1/lib` directory.
@@ -44,6 +46,12 @@ class ProjectConfiguration extends sfProjectConfiguration
 }
 
 ```
+
+## From 1.5.18 to 1.5.19
+
+- If you are using `sfAPCCache` you will need to switch to `sfAPCuCache`.
+- If you are using `sfEAcceleratorCache` you will need to switch to some other supported cache.
+- If you are using `sfXCacheCache` you will need to switch to some other supported cache.
 
 ## Todo
 
